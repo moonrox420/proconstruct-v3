@@ -44,7 +44,7 @@ export default function Estimator() {
   const [zoom, setZoom] = useState(100);
   const [isProcessing, setIsProcessing] = useState(false);
   const [result, setResult] = useState(null);
-  const [saved, setSaved] = useState(false);
+  const [, setSaved] = useState(false);
 
   const uploadRef = useRef(null);
   const cameraRef = useRef(null);
@@ -125,8 +125,7 @@ export default function Estimator() {
     }
   };
 
-  const adjustZoom = (delta) =>
-    setZoom((z) => Math.min(ZOOM_MAX, Math.max(ZOOM_MIN, z + delta)));
+  const adjustZoom = (delta) => setZoom((z) => Math.min(ZOOM_MAX, Math.max(ZOOM_MIN, z + delta)));
 
   return (
     <div className="max-w-6xl mx-auto space-y-8">
@@ -314,7 +313,9 @@ export default function Estimator() {
                         <div className="text-right shrink-0">
                           <p className="text-lg font-black text-neon mono">{m.quantity}</p>
                           {line > 0 && (
-                            <p className="text-[10px] text-slate-500 mono">{formatCurrency(line)}</p>
+                            <p className="text-[10px] text-slate-500 mono">
+                              {formatCurrency(line)}
+                            </p>
                           )}
                         </div>
                       </div>
