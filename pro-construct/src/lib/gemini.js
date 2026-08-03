@@ -27,7 +27,7 @@ let warnedAboutDirect = false;
 function warnDirect() {
   if (!warnedAboutDirect) {
     warnedAboutDirect = true;
-     
+
     console.warn(
       '[Gemini] DIRECT browser calls are enabled (VITE_USE_DIRECT_GEMINI=true). ' +
         'Your API key is exposed. Use this for LOCAL DEV ONLY — never in production.',

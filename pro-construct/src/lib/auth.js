@@ -28,14 +28,12 @@ export async function initAuth() {
       try {
         return await signInWithCustomToken(auth, customToken);
       } catch (customTokenError) {
-         
         console.warn('Custom token sign-in failed; falling back to anonymous.', customTokenError);
         return await signInAnonymously(auth);
       }
     }
     return await signInAnonymously(auth);
   } catch (err) {
-     
     console.error('Auth initialization error:', err);
     throw err;
   }

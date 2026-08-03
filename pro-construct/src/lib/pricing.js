@@ -69,15 +69,14 @@ const UNIT_SYNONYMS = {
 /** Normalize a raw unit token to a canonical key, or null if unrecognized. */
 export function normalizeUnit(token) {
   if (!token) return null;
-  const clean = String(token)
-    .toLowerCase()
-    .replace(/[.()]/g, '')
-    .trim();
+  const clean = String(token).toLowerCase().replace(/[.()]/g, '').trim();
   if (!clean) return null;
   if (UNIT_SYNONYMS[clean]) return UNIT_SYNONYMS[clean];
   // try first word (e.g. "bundles (15% waste)")
   const first = clean.split(/\s+/)[0];
-  return UNIT_SYNONYMS[first] || (DEFAULT_UNIT_COSTS[first?.toUpperCase()] ? first.toUpperCase() : null);
+  return (
+    UNIT_SYNONYMS[first] || (DEFAULT_UNIT_COSTS[first?.toUpperCase()] ? first.toUpperCase() : null)
+  );
 }
 
 /**

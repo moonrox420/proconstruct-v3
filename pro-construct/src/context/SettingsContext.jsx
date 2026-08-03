@@ -93,7 +93,18 @@ export function SettingsProvider({ children }) {
       resetCosts,
       t,
     }),
-    [lang, setLang, company, setCompany, themeBlend, setThemeBlend, unitCosts, setUnitCost, resetCosts, t],
+    [
+      lang,
+      setLang,
+      company,
+      setCompany,
+      themeBlend,
+      setThemeBlend,
+      unitCosts,
+      setUnitCost,
+      resetCosts,
+      t,
+    ],
   );
 
   return <SettingsContext.Provider value={value}>{children}</SettingsContext.Provider>;

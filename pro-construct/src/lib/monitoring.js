@@ -30,7 +30,6 @@ export function captureError(error, context = {}) {
     ts: new Date().toISOString(),
   };
 
-   
   console.error('[monitoring]', payload.message, context);
 
   if (WEBHOOK && typeof fetch === 'function') {

@@ -179,4 +179,7 @@ This started as a full production rewrite. Highlights:
 - **Tooling:** real Tailwind + PostCSS build (no more CDN), ESLint + Prettier, npm scripts.
 - **Completed features:** Punchlist CRUD and Consultant Chat are now fully implemented and persisted; Settings (branding, language, theme, logout) is wired up.
 - **Quality:** error boundary, hardened AI JSON parsing with retry/fallback, lazy-loaded views, memoized derived data, accessibility labels, and i18n.
+
+```
+
 ```

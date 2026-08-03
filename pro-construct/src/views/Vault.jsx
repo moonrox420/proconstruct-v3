@@ -42,7 +42,9 @@ export default function Vault() {
 
   return (
     <div className="space-y-6">
-      <h2 className="text-3xl font-black text-white uppercase tracking-tight">{t('vault.title')}</h2>
+      <h2 className="text-3xl font-black text-white uppercase tracking-tight">
+        {t('vault.title')}
+      </h2>
 
       {loading ? (
         <p className="text-sm text-slate-500">{t('common.loading')}</p>
@@ -123,7 +125,9 @@ export default function Vault() {
                           >
                             <span className="text-slate-300 truncate">
                               {m.item}
-                              {m.notes ? <span className="text-slate-600"> — {m.notes}</span> : null}
+                              {m.notes ? (
+                                <span className="text-slate-600"> — {m.notes}</span>
+                              ) : null}
                             </span>
                             <span className="flex items-center gap-3 shrink-0">
                               <span className="mono font-bold text-neon">{m.quantity}</span>

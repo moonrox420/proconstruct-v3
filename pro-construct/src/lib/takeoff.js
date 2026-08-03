@@ -59,9 +59,7 @@ export function validateAndRepairTakeoff(raw) {
       ? data.items
       : [];
 
-  const materials = sourceList
-    .map(normalizeMaterial)
-    .filter((m) => m && (m.item || m.quantity));
+  const materials = sourceList.map(normalizeMaterial).filter((m) => m && (m.item || m.quantity));
 
   const totalNum = Number(data.total_est ?? data.total ?? data.estimate);
 
